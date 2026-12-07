@@ -1,0 +1,1 @@
+{"dependencies":{"sharp":"^0.35.6"},"description":"World news of 6 December 2026 summed up in one 1024x1024 image","devDependencies":{"tsx":"^4.0.0"},"name":"news-image-20261206","scripts":{"start":"npx tsx main.ts"},"type":"module","version":"1.0.0"}

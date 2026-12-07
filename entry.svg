@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" fill="#f4efe4"/>
+  <rect width="1024" height="172" fill="#10243e"/>
+  <rect y="172" width="1024" height="6" fill="#c0392b"/>
+  <text x="32" y="62" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="58" font-weight="bold" letter-spacing="3" fill="#ffffff">WORLD NEWS</text>
+  <text x="32" y="112" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" letter-spacing="4" fill="#f2c14e">SUNDAY &#183; 6 DECEMBER 2026</text>
+  <text x="992" y="62" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="22" font-weight="bold" fill="#ffffff" text-anchor="end">6 STORIES</text>
+  <text x="992" y="96" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" fill="#b9c4d4" text-anchor="end">That shaped the day</text>
+  <text x="992" y="126" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="18" fill="#b9c4d4" text-anchor="end">One page &#183; One picture</text>
+  
+  <g>
+    <rect x="32" y="196" width="470" height="252" rx="14" fill="#ffffff" stroke="#d9d2c2" stroke-width="1.5"/>
+    <rect x="32" y="196" width="470" height="8" rx="4" fill="#c0392b"/>
+    <circle cx="76" cy="248" r="24" fill="#10243e"/>
+    <text x="76" y="257" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">01</text>
+    <text x="110" y="232" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#c0392b">STRAIT OF HORMUZ</text>
+    <text x="110" y="258" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">Five tankers on fire in</text>
+<text x="110" y="290" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">Hormuz</text>
+    <text x="56" y="330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">Iran says five tankers caught fire in the</text>
+<text x="56" y="357" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">strait. An Indian tanker was hit off the UAE,</text>
+<text x="56" y="384" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">and a US F-16 went down nearby; its pilot was</text>
+<text x="56" y="411" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">rescued.</text>
+  </g>
+
+  <g>
+    <rect x="522" y="196" width="470" height="252" rx="14" fill="#ffffff" stroke="#d9d2c2" stroke-width="1.5"/>
+    <rect x="522" y="196" width="470" height="8" rx="4" fill="#c0392b"/>
+    <circle cx="566" cy="248" r="24" fill="#10243e"/>
+    <text x="566" y="257" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">02</text>
+    <text x="600" y="232" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#c0392b">PAKISTAN</text>
+    <text x="600" y="258" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">Eight hostages killed at</text>
+<text x="600" y="290" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">mine</text>
+    <text x="546" y="330" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">Gunmen stormed the Reko Diq copper and gold</text>
+<text x="546" y="357" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">mine in Balochistan. Over 1,000 workers were</text>
+<text x="546" y="384" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">evacuated; all seven attackers were killed.</text>
+  </g>
+
+  <g>
+    <rect x="32" y="466" width="470" height="252" rx="14" fill="#ffffff" stroke="#d9d2c2" stroke-width="1.5"/>
+    <rect x="32" y="466" width="470" height="8" rx="4" fill="#c0392b"/>
+    <circle cx="76" cy="518" r="24" fill="#10243e"/>
+    <text x="76" y="527" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">03</text>
+    <text x="110" y="502" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#c0392b">GAZA</text>
+    <text x="110" y="528" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">Hamas military chief</text>
+<text x="110" y="560" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">killed</text>
+    <text x="56" y="600" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">Israel says it killed Nafez Sabih, head of</text>
+<text x="56" y="627" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">Hamas's armed wing in Gaza, in an overnight</text>
+<text x="56" y="654" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">strike on a residential building.</text>
+  </g>
+
+  <g>
+    <rect x="522" y="466" width="470" height="252" rx="14" fill="#ffffff" stroke="#d9d2c2" stroke-width="1.5"/>
+    <rect x="522" y="466" width="470" height="8" rx="4" fill="#c0392b"/>
+    <circle cx="566" cy="518" r="24" fill="#10243e"/>
+    <text x="566" y="527" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">04</text>
+    <text x="600" y="502" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#c0392b">UKRAINE</text>
+    <text x="600" y="528" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">Twelve killed as dam is</text>
+<text x="600" y="560" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">hit</text>
+    <text x="546" y="600" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">Russian missiles and drones struck Kyiv and</text>
+<text x="546" y="627" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">the Kaniv dam on the Dnipro. The Zaporizhzhia</text>
+<text x="546" y="654" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">nuclear plant is back on the grid.</text>
+  </g>
+
+  <g>
+    <rect x="32" y="736" width="470" height="252" rx="14" fill="#ffffff" stroke="#d9d2c2" stroke-width="1.5"/>
+    <rect x="32" y="736" width="470" height="8" rx="4" fill="#c0392b"/>
+    <circle cx="76" cy="788" r="24" fill="#10243e"/>
+    <text x="76" y="797" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">05</text>
+    <text x="110" y="772" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#c0392b">UNITED STATES</text>
+    <text x="110" y="798" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">First firing squad since</text>
+<text x="110" y="830" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">1961</text>
+    <text x="56" y="870" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">The US military executed Fort Hood gunman</text>
+<text x="56" y="897" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">Nidal Hasan in Texas. The Supreme Court turned</text>
+<text x="56" y="924" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">down his final appeal minutes before.</text>
+  </g>
+
+  <g>
+    <rect x="522" y="736" width="470" height="252" rx="14" fill="#ffffff" stroke="#d9d2c2" stroke-width="1.5"/>
+    <rect x="522" y="736" width="470" height="8" rx="4" fill="#c0392b"/>
+    <circle cx="566" cy="788" r="24" fill="#10243e"/>
+    <text x="566" y="797" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="24" font-weight="bold" fill="#ffffff" text-anchor="middle">06</text>
+    <text x="600" y="772" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="14" font-weight="bold" letter-spacing="2" fill="#c0392b">CHINA</text>
+    <text x="600" y="798" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="27" font-weight="bold" fill="#10243e">26 killed in tunnel fire</text>
+    <text x="546" y="838" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">A truck caught fire in a Fujian expressway</text>
+<text x="546" y="865" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">tunnel, killing 26 people, most of them bus</text>
+<text x="546" y="892" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="19" fill="#3c4a5c">passengers, late on Friday.</text>
+  </g>
+  <text x="512" y="1002" font-family="Noto Sans, DejaVu Sans, sans-serif" font-size="15" fill="#7a7568" text-anchor="middle">Sources: AP &#183; Reuters &#183; AFP &#183; CCTV &#183; IAEA &#183; US Central Command &#8212; 6 December 2026</text>
+</svg>
